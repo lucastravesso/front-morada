@@ -3,7 +3,6 @@
   background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
   overflow-x: hidden;
-  scroll-behavior: smooth;
 }
 
 .collections-main {
@@ -39,16 +38,6 @@
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: titleGlow 4s ease-in-out infinite;
-}
-
-.collections-hero__title-line {
-  display: block;
-  animation: titleFloat 6s ease-in-out infinite;
-}
-
-.collections-hero__title-line:nth-child(2) {
-  animation-delay: 0.5s;
 }
 
 .collections-hero__subtitle {
@@ -56,54 +45,8 @@
   color: #e0e0e0;
   margin-bottom: 40px;
   opacity: 0.8;
-  animation: fadeInUp 1s ease-out 0.5s both;
 }
 
-.collections-hero__floating-elements {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-.floating-element {
-  position: absolute;
-  font-size: 2rem;
-  animation: float 6s ease-in-out infinite;
-  opacity: 0.6;
-}
-
-.floating-element--1 {
-  top: 20%;
-  left: 10%;
-  animation-delay: 0s;
-}
-
-.floating-element--2 {
-  top: 30%;
-  right: 15%;
-  animation-delay: 1s;
-}
-
-.floating-element--3 {
-  top: 60%;
-  left: 20%;
-  animation-delay: 2s;
-}
-
-.floating-element--4 {
-  top: 70%;
-  right: 10%;
-  animation-delay: 3s;
-}
-
-.floating-element--5 {
-  top: 40%;
-  left: 50%;
-  animation-delay: 4s;
-}
 
 .collections-hero__visual {
   position: absolute;
@@ -112,13 +55,6 @@
   width: 100%;
   height: 100%;
   pointer-events: none;
-}
-
-.hero-orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(40px);
-  animation: orbFloat 20s ease-in-out infinite;
 }
 
 .hero-orb--1 {

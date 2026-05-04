@@ -144,6 +144,9 @@ const SearchDropdown = () => {
         setIsOpen(false);
         setSelectedIndex(-1);
         break;
+      default:
+        // Para outros casos, não faz nada
+        break;
     }
   };
 

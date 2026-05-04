@@ -4,7 +4,6 @@ import './AboutPage.css';
 
 const AboutPage = () => {
   const [activeTimeline, setActiveTimeline] = useState(0);
-  const [hoveredValue, setHoveredValue] = useState(null);
 
   const timelineEvents = [
     {
@@ -200,8 +199,6 @@ const AboutPage = () => {
                   key={index}
                   className="value-card"
                   style={{ '--value-color': value.color }}
-                  onMouseEnter={() => setHoveredValue(index)}
-                  onMouseLeave={() => setHoveredValue(null)}
                 >
                   <div className="value-icon" style={{ background: `linear-gradient(135deg, ${value.color}, ${value.color}88)` }}>
                     {value.icon}

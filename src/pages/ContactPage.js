@@ -25,13 +25,13 @@ const ContactPage = () => {
     {
       icon: '📱',
       title: 'WhatsApp',
-      value: '(11) 99999-9999',
+      value: '+55 11 93247-8989',
       description: 'Segunda a Sábado, 9h-18h'
     },
     {
       icon: '📍',
       title: 'Endereço',
-      value: 'São Paulo, SP - Brasil',
+      value: 'Guararema, SP - Brasil',
       description: 'Atendimento online em todo país'
     },
     {

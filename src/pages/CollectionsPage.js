@@ -98,7 +98,6 @@ const collections = [
 
 const CollectionsPage = () => {
   const [selectedCollection, setSelectedCollection] = useState(null);
-  const [hoveredCollection, setHoveredCollection] = useState(null);
   const [filter, setFilter] = useState('all');
 
   useEffect(() => {
@@ -186,8 +185,6 @@ const CollectionsPage = () => {
                 key={collection.id}
                 className={`collection-card ${selectedCollection?.id === collection.id ? 'collection-card--expanded' : ''}`}
                 style={{ '--card-index': index }}
-                onMouseEnter={() => setHoveredCollection(collection.id)}
-                onMouseLeave={() => setHoveredCollection(null)}
                 onClick={() => handleCollectionClick(collection)}
               >
                 <div className="collection-card__visual" style={{ background: collection.gradient }}>

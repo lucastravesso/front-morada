@@ -18,8 +18,7 @@ const Hero = () => {
                 />
               </div>
               <Typography variant="h1" className="hero__title">
-                <span className="hero__title-line">Morada</span>
-                <span className="hero__title-line">Lunar</span>
+                Morada Lunar
               </Typography>
               <Typography variant="h2" className="hero__subtitle">
                 Artesanato com Alma
@@ -56,13 +55,6 @@ const Hero = () => {
             </div>
           </div>
           <div className="hero__right">
-            <div className="hero__floating-elements">
-              <div className="floating-element floating-element--1">🌙</div>
-              <div className="floating-element floating-element--2">✨</div>
-              <div className="floating-element floating-element--3">🌟</div>
-              <div className="floating-element floating-element--4">💫</div>
-              <div className="floating-element floating-element--5">🔮</div>
-            </div>
             <div className="hero__messy-cards">
               <div className="hero__feature-card hero__feature-card--1">
                 <div className="hero__feature-icon">🌙</div>
