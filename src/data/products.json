@@ -1,0 +1,244 @@
+{
+  "categories": {
+    "ceramica": {
+      "title": "Cerâmica Artesanal",
+      "subtitle": "Peças únicas moldadas com amor e tradição",
+      "description": "Nossa coleção de cerâmica combina técnicas ancestrais com design contemporâneo, criando peças que contam histórias e transformam espaços. Cada vaso, porta-jóias e objeto decorativo é moldado à mão, passando por um processo cuidadoso de secagem, queima e finalização.",
+      "background": "linear-gradient(135deg, #f5e6d3 0%, #e8d4b0 100%)",
+      "accentColor": "#8b6f47",
+      "icon": "🏺"
+    },
+    "micangas": {
+      "title": "Miçangas Coloridas",
+      "subtitle": "Arte em cada detalhe, cor em cada ponto",
+      "description": "Trabalhos manuais com miçangas que unem tradição indígena com design moderno. Cada peça é criada ponto por ponto, seguindo padrões ancestrais e técnicas passadas por gerações, resultando em acessórios vibrantes e cheios de significado.",
+      "background": "linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%)",
+      "accentColor": "#fdcb6e",
+      "icon": "📿"
+    },
+    "quadros": {
+      "title": "Quadros Artísticos",
+      "subtitle": "Arte que transforma paredes em galerias",
+      "description": "Nossos quadros são mais que decoração, são janelas para universos imaginários. Criados com técnicas mistas, pintura acrílica e muito amor, cada obra carrega uma energia única e uma história para contar.",
+      "background": "linear-gradient(135deg, #e8d4ff 0%, #d4b6ff 100%)",
+      "accentColor": "#8b5cf6",
+      "icon": "🖼️"
+    },
+    "velas": {
+      "title": "Velas Aromáticas",
+      "subtitle": "Luz e aroma para iluminar seus momentos",
+      "description": "Velas artesanais feitas com cera de alta qualidade e essências naturais. Perfeitas para criar ambientes relaxantes, meditar ou simplesmente adicionar um toque aconchegante ao seu espaço.",
+      "background": "linear-gradient(135deg, #ffcccc 0%, #ffb3b3 100%)",
+      "accentColor": "#ff6b6b",
+      "icon": "🕯️"
+    },
+    "artesanatos": {
+      "title": "Artesanatos Únicos",
+      "subtitle": "O talento manual em cada detalhe",
+      "description": "Uma coleção diversificada que celebra a criatividade humana e a riqueza cultural brasileira. Desde incensários até objetos decorativos, cada peça é única e carrega a alma de seu artesão.",
+      "background": "linear-gradient(135deg, #d4f4dd 0%, #b8e6cc 100%)",
+      "accentColor": "#27ae60",
+      "icon": "🎭"
+    },
+    "mandalas": {
+      "title": "Mandalas Sagradas",
+      "subtitle": "Geometria sagrada em harmonia perfeita",
+      "description": "Mandalas criadas com intenção e precisão, cada uma com seu próprio significado energético. Usadas para meditação, cura e transformação, essas peças conectam você com padrões universais de harmonia.",
+      "background": "linear-gradient(135deg, #ffe5f1 0%, #ffc2d1 100%)",
+      "accentColor": "#e91e63",
+      "icon": "🔮"
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "title": "Porta-Jóias de Folha",
+      "description": "Um lindo porta-jóias de folha para deixar seu ambiente mais vivo. Perfeito para guardar pequenos tesouros com elegância natural.",
+      "image": "/images/folha-ceramica.webp",
+      "price": "R$ 69,90",
+      "category": "ceramica",
+      "badge": "Personalizável",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Conjunto Porta-Jóias",
+      "description": "Conjunto com porta-jóias que podem ser usados como enfeites ou para sua imaginação. Três peças harmoniosas para organizar seus itens.",
+      "image": "/images/conjunto-portas.webp",
+      "price": "R$ 69,90",
+      "category": "ceramica",
+      "badge": "Conjunto",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Vaso Cerâmico Tribal",
+      "description": "Vaso inspirado em padrões tribais com acabamento único. Uma peça que conta histórias de culturas ancestrais.",
+      "image": "/images/folha-ceramica.webp",
+      "price": "R$ 89,90",
+      "category": "ceramica",
+      "badge": "Exclusivo",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Pulseira Tribal",
+      "description": "Pulseira feita com miçangas coloridas em padrões tradicionais. Cada ponto colocado com intenção e significado.",
+      "image": "/images/conjunto-portas.webp",
+      "price": "R$ 39,90",
+      "category": "micangas",
+      "badge": "Feito à mão",
+      "featured": true
+    },
+    {
+      "id": 5,
+      "title": "Colar Mandala",
+      "description": "Colar com miçangas formando mandala sagrada. Um amuleto de proteção e beleza para seu dia a dia.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 49,90",
+      "category": "micangas",
+      "badge": "Especial",
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Anel Miçangas",
+      "description": "Anel ajustável com miçangas coloridas. Leve, vibrante e cheio de energia positiva.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 29,90",
+      "category": "micangas",
+      "badge": "Ajustável",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Quadro de Mandala",
+      "description": "Com lindos tons de azul, uma mandala que traz paz e harmonia. Perfeito para espaços de meditação.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 39,90",
+      "category": "quadros",
+      "badge": "Kit",
+      "featured": true
+    },
+    {
+      "id": 8,
+      "title": "Quadro de Cogumelos Lunares",
+      "description": "Obra de arte mística com cogumelos que iluminam a noite. Uma janela para um mundo mágico.",
+      "image": "/images/quadro-cogumelo.webp",
+      "price": "R$ 39,90",
+      "category": "quadros",
+      "badge": "Mágico",
+      "featured": true
+    },
+    {
+      "id": 9,
+      "title": "Pintura Abstrata",
+      "description": "Obra única com cores vibrantes e formas fluidas. Cada visualização revela novos detalhes.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 79,90",
+      "category": "quadros",
+      "badge": "Único",
+      "featured": false
+    },
+    {
+      "id": 10,
+      "title": "Vela de Lavanda",
+      "description": "Vela aromática com essência de lavanda para relaxamento. Perfeita para momentos de paz.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 29,90",
+      "category": "velas",
+      "badge": "Aromática",
+      "featured": true
+    },
+    {
+      "id": 11,
+      "title": "Vela de Sândalo",
+      "description": "Vela com aroma de sândalo para meditação. Ajuda a concentrar a mente e acalmar o espírito.",
+      "image": "/images/quadro-cogumelo.webp",
+      "price": "R$ 34,90",
+      "category": "velas",
+      "badge": "Meditação",
+      "featured": true
+    },
+    {
+      "id": 12,
+      "title": "Vela de Citronela",
+      "description": "Vela natural que repele insetos. Ideal para ambientes externos e noites de verão.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 24,90",
+      "category": "velas",
+      "badge": "Natural",
+      "featured": false
+    },
+    {
+      "id": 13,
+      "title": "Incensário de Baleia",
+      "description": "Lindo incensário de baleia resinado, perfeito para seus momentos de meditação. Um guardião oceânico.",
+      "image": "/images/baleia-insenso.webp",
+      "price": "R$ 59,90",
+      "category": "artesanatos",
+      "badge": "Novo",
+      "featured": true
+    },
+    {
+      "id": 14,
+      "title": "Conjunto de Incensários",
+      "description": "Conjunto com incensários de diferentes tamanhos para diversificar seus ambientes. Três guardiões espirituais.",
+      "image": "/images/conjunto-insenso.webp",
+      "price": "R$ 79,90",
+      "category": "artesanatos",
+      "badge": "Conjunto",
+      "featured": true
+    },
+    {
+      "id": 15,
+      "title": "Cinzeiro de ET",
+      "description": "Um cinzeiro que veio de outro mundo e decidiu se instalar na sua casa. Design único e divertido.",
+      "image": "/images/et-cinzeiro.webp",
+      "price": "R$ 79,90",
+      "category": "artesanatos",
+      "badge": "Cósmico",
+      "featured": true
+    },
+    {
+      "id": 16,
+      "title": "Suporte de Plantas",
+      "description": "Suporte artesanal para pequenas plantas. Feito com madeira reciclada e muito amor.",
+      "image": "/images/folha-ceramica.webp",
+      "price": "R$ 45,90",
+      "category": "artesanatos",
+      "badge": "Ecológico",
+      "featured": false
+    },
+    {
+      "id": 17,
+      "title": "Mandala Semente da Vida",
+      "description": "Mandala sagrada representando a criação e a unidade. Padrão geométrico sagrado em todos os níveis.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 89,90",
+      "category": "mandalas",
+      "badge": "Sagrada",
+      "featured": true
+    },
+    {
+      "id": 18,
+      "title": "Mandala Flor de Lótus",
+      "description": "Símbolo de pureza e renascimento espiritual. Lembra que mesmo na lama, podemos florescer.",
+      "image": "/images/quadro-cogumelo.webp",
+      "price": "R$ 79,90",
+      "category": "mandalas",
+      "badge": "Espiritual",
+      "featured": true
+    },
+    {
+      "id": 19,
+      "title": "Mandala Solar",
+      "description": "Mandala com energia solar para prosperidade e vitalidade. Conecta você com o poder do sol.",
+      "image": "/images/mandala.webp",
+      "price": "R$ 69,90",
+      "category": "mandalas",
+      "badge": "Energético",
+      "featured": false
+    }
+  ]
+}

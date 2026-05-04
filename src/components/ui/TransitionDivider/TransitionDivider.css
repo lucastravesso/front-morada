@@ -1,0 +1,225 @@
+.transition-divider {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(180deg, 
+    rgba(235, 231, 243, 0) 0%, 
+    rgba(235, 231, 243, 0.3) 50%, 
+    rgba(235, 231, 243, 0.6) 100%
+  );
+  overflow: hidden;
+  margin-top: -60px;
+  margin-bottom: 60px;
+}
+
+.transition-divider__container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Círculos Decorativos */
+.transition-divider__pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.6;
+}
+
+.transition-divider__circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-purple), #8b5cf6);
+  animation: float 6s ease-in-out infinite;
+}
+
+.transition-divider__circle--1 {
+  width: 8px;
+  height: 8px;
+  top: 20px;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.transition-divider__circle--2 {
+  width: 12px;
+  height: 12px;
+  top: 40px;
+  left: 25%;
+  animation-delay: 1s;
+}
+
+.transition-divider__circle--3 {
+  width: 6px;
+  height: 6px;
+  top: 15px;
+  left: 40%;
+  animation-delay: 2s;
+}
+
+.transition-divider__circle--4 {
+  width: 10px;
+  height: 10px;
+  top: 35px;
+  left: 55%;
+  animation-delay: 0.5s;
+}
+
+.transition-divider__circle--5 {
+  width: 14px;
+  height: 14px;
+  top: 25px;
+  left: 70%;
+  animation-delay: 1.5s;
+}
+
+.transition-divider__circle--6 {
+  width: 8px;
+  height: 8px;
+  top: 45px;
+  left: 85%;
+  animation-delay: 2.5s;
+}
+
+/* Ondas SVG */
+.transition-divider__waves {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+}
+
+.transition-divider__wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  animation: wave 8s ease-in-out infinite;
+}
+
+.transition-divider__wave--2 {
+  animation-delay: 2s;
+  opacity: 0.7;
+}
+
+.transition-divider__wave--3 {
+  animation-delay: 4s;
+  opacity: 0.5;
+}
+
+/* Pontos Decorativos */
+.transition-divider__dots {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  transform: translateY(-50%);
+}
+
+.transition-divider__dot {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--accent-purple);
+  border-radius: 50%;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.transition-divider__dot--1 { left: 5%; animation-delay: 0s; }
+.transition-divider__dot--2 { left: 15%; animation-delay: 0.5s; }
+.transition-divider__dot--3 { left: 25%; animation-delay: 1s; }
+.transition-divider__dot--4 { left: 35%; animation-delay: 1.5s; }
+.transition-divider__dot--5 { left: 45%; animation-delay: 2s; }
+.transition-divider__dot--6 { left: 55%; animation-delay: 2.5s; }
+.transition-divider__dot--7 { left: 65%; animation-delay: 0.5s; }
+.transition-divider__dot--8 { left: 75%; animation-delay: 1s; }
+
+/* Linhas Divisórias */
+.transition-divider__line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  height: 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transition-divider__line-segment {
+  width: 30%;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    var(--accent-purple) 50%, 
+    transparent 100%
+  );
+  opacity: 0.3;
+}
+
+/* Animações */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .transition-divider {
+    height: 80px;
+    margin-top: -40px;
+    margin-bottom: 40px;
+  }
+  
+  .transition-divider__circle--1 { left: 5%; }
+  .transition-divider__circle--2 { left: 20%; }
+  .transition-divider__circle--3 { left: 35%; }
+  .transition-divider__circle--4 { left: 50%; }
+  .transition-divider__circle--5 { left: 65%; }
+  .transition-divider__circle--6 { left: 80%; }
+  
+  .transition-divider__wave {
+    height: 40px;
+  }
+  
+  .transition-divider__dot--8 { display: none; }
+  .transition-divider__dot--7 { left: 70%; }
+  
+  .transition-divider__line {
+    width: 90%;
+  }
+}

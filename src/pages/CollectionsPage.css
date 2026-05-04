@@ -1,0 +1,779 @@
+.collections-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.collections-main {
+  position: relative;
+}
+
+/* Hero Section */
+.collections-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+}
+
+.collections-hero__content {
+  text-align: center;
+  z-index: 2;
+  position: relative;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.collections-hero__title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 0.9;
+  background: linear-gradient(135deg, #8b5cf6, #a855f7, #ec4899, #f59e0b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: titleGlow 4s ease-in-out infinite;
+}
+
+.collections-hero__title-line {
+  display: block;
+  animation: titleFloat 6s ease-in-out infinite;
+}
+
+.collections-hero__title-line:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.collections-hero__subtitle {
+  font-size: 1.25rem;
+  color: #e0e0e0;
+  margin-bottom: 40px;
+  opacity: 0.8;
+  animation: fadeInUp 1s ease-out 0.5s both;
+}
+
+.collections-hero__floating-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.floating-element {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.6;
+}
+
+.floating-element--1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-element--2 {
+  top: 30%;
+  right: 15%;
+  animation-delay: 1s;
+}
+
+.floating-element--3 {
+  top: 60%;
+  left: 20%;
+  animation-delay: 2s;
+}
+
+.floating-element--4 {
+  top: 70%;
+  right: 10%;
+  animation-delay: 3s;
+}
+
+.floating-element--5 {
+  top: 40%;
+  left: 50%;
+  animation-delay: 4s;
+}
+
+.collections-hero__visual {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  animation: orbFloat 20s ease-in-out infinite;
+}
+
+.hero-orb--1 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.4) 0%, transparent 70%);
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.hero-orb--2 {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.3) 0%, transparent 70%);
+  top: 60%;
+  right: 20%;
+  animation-delay: 5s;
+}
+
+.hero-orb--3 {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.2) 0%, transparent 70%);
+  bottom: 20%;
+  left: 30%;
+  animation-delay: 10s;
+}
+
+/* Filter Section */
+.collections-filter {
+  padding: 60px 20px;
+  background: rgba(139, 92, 246, 0.05);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.collections-filter__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.filter-chip {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  color: #e0e0e0;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+}
+
+.filter-chip::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.filter-chip:hover {
+  background: rgba(139, 92, 246, 0.2);
+  border-color: var(--accent-purple);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.filter-chip:hover::before {
+  left: 100%;
+}
+
+.filter-chip--active {
+  background: var(--accent-purple);
+  border-color: var(--accent-purple);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Collections Grid */
+.collections-grid-section {
+  padding: 80px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+}
+
+.collection-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  animation: cardEntrance 0.8s ease-out both;
+  animation-delay: calc(var(--card-index) * 0.1s);
+}
+
+.collection-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(139, 92, 246, 0.3);
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+.collection-card--expanded {
+  grid-column: span 2;
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.collection-card__visual {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.collection-card__image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.collection-card__image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.collection-card:hover .collection-card__image {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.collection-card__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.collection-card__floating-tags {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.floating-tag {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  color: white;
+  animation: tagFloat 3s ease-in-out infinite;
+}
+
+.floating-tag--1 {
+  animation-delay: 0s;
+}
+
+.collection-card__content {
+  padding: 30px;
+}
+
+.collection-card__name {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #fff, #e0e0e0);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.collection-card__description {
+  color: #e0e0e0;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.collection-card__products-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.product-preview-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  animation: slideIn 0.5s ease-out both;
+  animation-delay: var(--delay);
+}
+
+.product-preview-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(10px);
+}
+
+.product-preview-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-preview-name {
+  flex: 1;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.product-preview-price {
+  color: var(--accent-purple);
+  font-weight: 600;
+}
+
+.collection-card__action {
+  width: 100%;
+  background: linear-gradient(135deg, var(--accent-purple), #a855f7);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.collection-card__action::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.collection-card__action:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.4);
+}
+
+.collection-card__action:hover::before {
+  left: 100%;
+}
+
+.collection-card__expanded-content {
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.expanded-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.expanded-product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.expanded-product-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
+
+.expanded-product-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.expanded-product-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.expanded-product-info p {
+  color: var(--accent-purple);
+  font-weight: 500;
+  text-align: center;
+}
+
+/* CTA Section */
+.collections-cta {
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+  background: radial-gradient(ellipse at center, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+}
+
+.collections-cta__content {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.collections-cta__title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.collections-cta__subtitle {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+.collections-cta__button {
+  background: linear-gradient(135deg, var(--accent-purple), #a855f7);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.collections-cta__button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.collections-cta__button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.4);
+}
+
+.collections-cta__button:hover::before {
+  left: 100%;
+}
+
+.collections-cta__visual {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.cta-particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cta-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--accent-purple);
+  border-radius: 50%;
+  animation: particleFloat 10s ease-in-out infinite;
+  animation-delay: calc(var(--particle-index) * 0.5s);
+  opacity: 0.6;
+}
+
+.cta-particle:nth-child(odd) {
+  background: #ec4899;
+}
+
+/* Animations */
+@keyframes titleGlow {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.1);
+  }
+}
+
+@keyframes titleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(20px, -10px);
+  }
+  50% {
+    transform: translate(-10px, 20px);
+  }
+  75% {
+    transform: translate(-20px, -10px);
+  }
+}
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tagFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(5deg);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(100px);
+    opacity: 0;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .collections-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+  }
+  
+  .collection-card--expanded {
+    grid-column: span 1;
+  }
+  
+  .collections-hero__title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .collections-hero {
+    min-height: 80vh;
+    padding: 40px 20px;
+  }
+  
+  .collections-hero__title {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+  
+  .collections-hero__subtitle {
+    font-size: 1rem;
+  }
+  
+  .collections-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .collections-grid-section {
+    padding: 60px 20px;
+  }
+  
+  .collections-filter {
+    padding: 40px 20px;
+  }
+  
+  .collections-cta {
+    padding: 80px 20px;
+  }
+  
+  .collections-cta__title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  
+  .collections-cta__subtitle {
+    font-size: 1rem;
+  }
+  
+  .collections-cta__button {
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+  
+  .collection-card__visual {
+    height: 250px;
+  }
+  
+  .collection-card__image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .collection-card__name {
+    font-size: 1.5rem;
+  }
+  
+  .expanded-products {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .collections-hero__title {
+    font-size: 2rem;
+  }
+  
+  .floating-element {
+    font-size: 1.5rem;
+  }
+  
+  .filter-chips {
+    gap: 8px;
+  }
+  
+  .filter-chip {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  
+  .collection-card__content {
+    padding: 20px;
+  }
+  
+  .collection-card__visual {
+    height: 200px;
+  }
+  
+  .collection-card__image {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .product-preview-item img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .collections-cta__button {
+    padding: 12px 25px;
+    font-size: 14px;
+  }
+}

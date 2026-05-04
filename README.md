@@ -1,70 +1,120 @@
-# Getting Started with Create React App
+# Morada Lunar - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um e-commerce de artesanato e produtos artísticos desenvolvido com React.
 
-## Available Scripts
+## 📋 Descrição
 
-In the project directory, you can run:
+O Morada Lunar é uma plataforma online para venda de produtos artesanais, featuring:
+- Catálogo de produtos
+- Sistema de carrinho de compras
+- Processo de checkout
+- Design responsivo
+
+## 🚀 Tecnologias Utilizadas
+
+- **React 19.2.4** - Biblioteca principal
+- **React DOM 19.2.4** - Renderização no navegador
+- **Create React App** - Setup inicial do projeto
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── components/
+│   ├── ui/          # Componentes reutilizáveis (Typography, ProductCard, Hero, Sections)
+│   └── layout/      # Componentes de layout (Header, Footer)
+├── pages/           # Páginas da aplicação (Home, Cart, Checkout)
+├── assets/          # Imagens e recursos estáticos
+├── styles/          # Estilos globais
+└── App.js           # Componente principal com roteamento
+```
+
+## 🛠️ Scripts Disponíveis
+
+No diretório do projeto, você pode executar:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Inicia a aplicação em modo de desenvolvimento.\
+Abra [http://localhost:3000](http://localhost:3000) para visualizar no navegador.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+A página recarregará automaticamente quando você fizer alterações.\
+Erros de lint serão exibidos no console.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Inicia o executor de testes em modo watch interativo.\
+Veja a documentação sobre [execução de testes](https://facebook.github.io/create-react-app/docs/running-tests) para mais informações.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Cria a versão de produção na pasta `build`.\
+Faz o bundle correto do React em modo de produção e otimiza o build para melhor performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+O build é minificado e os nomes dos arquivos incluem hashes.\
+Sua aplicação está pronta para deploy!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Veja a seção sobre [deployment](https://facebook.github.io/create-react-app/docs/deployment) para mais informações.
 
 ### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**⚠️ Atenção: esta operação é irreversível! Uma vez que você executa `eject`, não pode voltar atrás!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Se você não estiver satisfeito com as ferramentas de build e configurações, pode executar `eject` a qualquer momento. Este comando removerá a dependência de build única do projeto.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🧭 Navegação
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+A aplicação utiliza um sistema de roteamento simples implementado no componente `App.js`:
+- `/` - Página inicial (MoradaLunarPage)
+- `/cart` - Carrinho de compras (CartPage)
+- `/checkout` - Finalização de compra (CheckoutPage)
 
-## Learn More
+## 🛒 Funcionalidades
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Carrinho de Compras
+- Adicionar produtos ao carrinho
+- Visualizar itens no carrinho
+- Calcular total da compra
+- Persistência no localStorage
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Checkout
+- Formulário de dados do cliente
+- Validação de campos
+- Processo de finalização da compra
 
-### Code Splitting
+## 📦 Instalação
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Clone o repositório:
+```bash
+git clone <url-do-repositorio>
+cd artes-front
+```
 
-### Analyzing the Bundle Size
+2. Instale as dependências:
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+3. Inicie a aplicação:
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+## 🔧 Desenvolvimento
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Adicionando Novos Componentes
 
-### Advanced Configuration
+1. Componentes de UI devem ser adicionados em `src/components/ui/`
+2. Componentes de layout devem ser adicionados em `src/components/layout/`
+3. Atualize os arquivos `index.js` correspondentes para exportar os novos componentes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Estilos
 
-### Deployment
+- Estilos globais estão em `src/styles/globals.css`
+- Estilos específicos de componentes devem seguir o padrão `ComponentName.css`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📝 Notas
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- O projeto foi reestruturado para remover o padrão Atomic Design em favor de uma estrutura mais simples
+- Componentes são exportados através de arquivos `index.js` para facilitar imports
+- O roteamento é implementado nativamente sem bibliotecas externas
